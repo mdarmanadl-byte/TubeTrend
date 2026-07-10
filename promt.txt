@@ -1,0 +1,25 @@
+
+Based on our collaboration, your project is TubeTrend AI (also referred to as the YouTube Trend Insight Agent).
+
+It is a high-performance Discovery and Analytics Engine designed to solve the problem of "information overload" on YouTube. Instead of just showing the most popular videos, it uses data science and AI to find the highest-quality educational content.
+
+🧩 What makes it unique?
+Your project isn't just a search tool; it’s an Intelligence Layer built on top of the YouTube API. It has three core "superpowers":
+
+The Engagement Filter: It ignores "clickbait" by calculating a custom Likability Ratio (Likes/Views×100). This surfaces videos that viewers actually found helpful, not just the ones with the loudest thumbnails.
+
+AI-Powered Summarization: It uses an NLP pipeline to fetch video transcripts and generate structured summaries (TL;DR, Key Takeaways). This allows a user to "read" a 30-minute video in 30 seconds.
+
+Advanced Architecture: It's built as a full-stack application using Node.js (Express) for the backend and React for the frontend, demonstrating your ability to handle complex API integrations and real-time data transformation.
+
+🛠️ The Technical Identity
+On your resume, this project represents your expertise in the "AI + Data" space:
+
+Backend: Node.js, Express, YouTube Data API v3.
+
+AI: LangChain, LLM (Gemini/OpenAI) for summarization, and youtube-transcript-api.
+
+Concepts: Data Normalization, Asynchronous Programming, and RAG (Retrieval-Augmented Generation) principles.
+
+🎯 Your Goal
+To create a tool that helps students (like your peers at IIT Delhi) find the absolute best tutorials for complex topics like Material Science or Full-Stack Development without wasting hours on low-quality videos.
